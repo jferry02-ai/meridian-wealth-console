@@ -1,6 +1,60 @@
 {
-  "updated": "2026-12-01T10:07:26+00:00",
+  "updated": "2026-12-02T16:58:07+00:00",
   "items": [
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Private companies added 76,000 jobs in November, close to expectations",
+      "body": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "published": "2026-12-02T15:25:52+00:00"
+    },
+    {
+      "tag": "Geopolitics",
+      "icon": "GEO",
+      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+      "body": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
+      "published": "2026-12-02T09:18:21+00:00"
+    },
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+      "body": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+      "published": "2026-12-02T08:28:24+00:00"
+    },
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "body": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "published": "2026-12-01T19:57:38+00:00"
+    },
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Job openings rose in October to highest level in more than two years",
+      "body": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "published": "2026-12-01T17:01:17+00:00"
+    },
+    {
+      "tag": "Rates",
+      "icon": "RAT",
+      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
+      "body": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
+      "published": "2026-12-01T11:23:18+00:00"
+    },
     {
       "tag": "Markets",
       "icon": "MAR",
@@ -18,60 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
       "published": "2026-12-01T05:07:54+00:00"
-    },
-    {
-      "tag": "Rates",
-      "icon": "RAT",
-      "title": "India\u2019s economy expands 7.9%, making room for a central bank rate hike",
-      "body": "A strong economic growth print would give India's central bank more room to tighten the monetary policy to curb rising inflation.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-      "published": "2026-11-30T11:06:32+00:00"
-    },
-    {
-      "tag": "Rates",
-      "icon": "RAT",
-      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-      "body": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "published": "2026-11-30T06:43:14+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-      "body": "The Kingdom is moving from \"spending and delivery at any cost\" to \"spending and delivery at the right cost,\" Economic Minister Faisal Alibrahim told CNBC.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-      "published": "2026-11-28T06:00:01+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Even the price of toys is on the rise. How Americans are scaling back holiday plans",
-      "body": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-      "published": "2026-11-27T21:45:41+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "\u2018Ready for any storm\u2019: UAE minister optimistic on economy as IMF lifts forecast",
-      "body": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
-      "published": "2026-11-27T08:47:36+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Spain\u2019s Pablo Hern\u00e1ndez de Cos set to lead European Central Bank",
-      "body": "De Cos will lead the ECB into a period of political uncertainty and choppy growth, after winning the backing needed to succeed Christine Lagarde next year.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/11/26/pablo-hernandez-de-cos-ecb-president.html",
-      "published": "2026-11-27T06:50:38+00:00"
     }
   ]
 }
