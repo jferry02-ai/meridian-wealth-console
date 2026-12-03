@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T16:58:07+00:00",
+  "updated": "2026-12-03T21:07:20+00:00",
   "items": [
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
+      "body": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
+      "published": "2026-12-03T02:44:30+00:00"
+    },
     {
       "tag": "Markets",
       "icon": "MAR",
@@ -63,15 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
       "published": "2026-12-01T08:27:32+00:00"
-    },
-    {
-      "tag": "Geopolitics",
-      "icon": "GEO",
-      "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-      "body": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-      "published": "2026-12-01T05:07:54+00:00"
     }
   ]
 }
