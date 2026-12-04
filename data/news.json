@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T21:07:20+00:00",
+  "updated": "2026-12-04T10:46:05+00:00",
   "items": [
     {
       "tag": "Markets",
@@ -8,7 +8,34 @@
       "body": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "published": "2026-12-03T02:44:30+00:00"
+      "published": "2026-12-04T09:46:44+00:00"
+    },
+    {
+      "tag": "Inflation",
+      "icon": "INF",
+      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "body": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+      "published": "2026-12-04T06:03:37+00:00"
+    },
+    {
+      "tag": "Rates",
+      "icon": "RAT",
+      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "body": "Trump said the pair discussed the economy and the labor market.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "published": "2026-12-03T22:50:01+00:00"
+    },
+    {
+      "tag": "Labor",
+      "icon": "LAB",
+      "title": "The big November jobs report will be released Friday. Here's what to expect",
+      "body": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "published": "2026-12-03T21:28:10+00:00"
     },
     {
       "tag": "Markets",
@@ -45,33 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
       "published": "2026-12-01T19:57:38+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Job openings rose in October to highest level in more than two years",
-      "body": "Available positions rose to 7.74 million, up by 214,000 from September to reach their highest since May 2024.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "published": "2026-12-01T17:01:17+00:00"
-    },
-    {
-      "tag": "Rates",
-      "icon": "RAT",
-      "title": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-      "body": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "published": "2026-12-01T11:23:18+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "South Korea exports more than double in November as chip shipments surge 265%",
-      "body": "South Korea\u2019s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
-      "published": "2026-12-01T08:27:32+00:00"
     }
   ]
 }
