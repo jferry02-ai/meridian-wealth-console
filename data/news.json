@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-05T03:00:19+00:00",
+  "updated": "2026-12-08T07:14:11+00:00",
   "items": [
+    {
+      "tag": "Geopolitics",
+      "icon": "GEO",
+      "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
+      "body": "Modern China's first generation of entrepreneurs face a business transition test.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "published": "2026-12-07T00:52:54+00:00"
+    },
+    {
+      "tag": "Labor",
+      "icon": "LAB",
+      "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
+      "body": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+      "published": "2026-12-06T15:06:45+00:00"
+    },
     {
       "tag": "Markets",
       "icon": "MAR",
@@ -54,24 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
       "published": "2026-12-03T21:28:10+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Private companies added 76,000 jobs in November, close to expectations",
-      "body": "The ADP report serves as a precursor for the nonfarm payrolls count that the Bureau of Labor Statistics will release Friday.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-      "published": "2026-12-02T15:25:52+00:00"
-    },
-    {
-      "tag": "Geopolitics",
-      "icon": "GEO",
-      "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-      "body": "North Korean and Chinese leaders called for stronger collaboration and closer ties as Beijing seeks to pull the reclusive world power closer to its orbit.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html",
-      "published": "2026-12-02T09:18:21+00:00"
     }
   ]
 }
