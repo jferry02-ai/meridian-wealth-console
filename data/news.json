@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-08T07:14:11+00:00",
+  "updated": "2026-12-09T06:02:09+00:00",
   "items": [
+    {
+      "tag": "Rates",
+      "icon": "RAT",
+      "title": "Trump demands lowest rates \u2018of any Country\u2019 ahead of Fed policy verdict",
+      "body": "The Fed is expected to raise rates by 25 basis points to 4%-4.25% as it seeks to tame above-target inflation.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+      "published": "2026-12-09T03:15:59+00:00"
+    },
+    {
+      "tag": "Geopolitics",
+      "icon": "GEO",
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "body": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "published": "2026-12-09T02:19:47+00:00"
+    },
+    {
+      "tag": "Rates",
+      "icon": "RAT",
+      "title": "Peterson: Why this could be the last boring Fed meeting",
+      "body": "The new chairman wants to reshape how the Fed debates and communicates. He faces a wall of resistance.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "published": "2026-12-08T16:05:05+00:00"
+    },
+    {
+      "tag": "Rates",
+      "icon": "RAT",
+      "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "body": "Most of the survey respondents are convinced that the inflation problem\u00a0facing Kevin Warsh and his Fed colleagues\u00a0is broader than just energy.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
+      "published": "2026-12-08T14:32:57+00:00"
+    },
     {
       "tag": "Geopolitics",
       "icon": "GEO",
@@ -36,42 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
       "published": "2026-12-04T13:57:27+00:00"
-    },
-    {
-      "tag": "Rates",
-      "icon": "RAT",
-      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "body": "Trump said the pair discussed the economy and the labor market.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "published": "2026-12-04T13:25:44+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Global economy to add 89 million net new jobs by 2032 \u2014 but worker skills gap looms",
-      "body": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html",
-      "published": "2026-12-04T09:46:44+00:00"
-    },
-    {
-      "tag": "Inflation",
-      "icon": "INF",
-      "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-      "body": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "published": "2026-12-04T06:03:37+00:00"
-    },
-    {
-      "tag": "Labor",
-      "icon": "LAB",
-      "title": "The big November jobs report will be released Friday. Here's what to expect",
-      "body": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-      "published": "2026-12-03T21:28:10+00:00"
     }
   ]
 }
