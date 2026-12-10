@@ -1,6 +1,42 @@
 {
-  "updated": "2026-12-09T06:02:09+00:00",
+  "updated": "2026-12-10T09:54:36+00:00",
   "items": [
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors",
+      "body": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+      "published": "2026-12-09T22:59:12+00:00"
+    },
+    {
+      "tag": "Inflation",
+      "icon": "INF",
+      "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+      "body": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+      "published": "2026-12-09T21:38:45+00:00"
+    },
+    {
+      "tag": "Rates",
+      "icon": "RAT",
+      "title": "Here is what changed in the new Fed statement",
+      "body": "This is a comparison of\u00a0Wednesday's\u00a0Federal Open Market Committee statement\u00a0with the one issued after\u00a0the Fed's\u00a0previous policymaking meeting in October.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+      "published": "2026-12-09T19:17:00+00:00"
+    },
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
+      "body": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+      "published": "2026-12-09T17:41:15+00:00"
+    },
     {
       "tag": "Rates",
       "icon": "RAT",
@@ -36,42 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
       "published": "2026-12-08T14:32:57+00:00"
-    },
-    {
-      "tag": "Geopolitics",
-      "icon": "GEO",
-      "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
-      "body": "Modern China's first generation of entrepreneurs face a business transition test.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "published": "2026-12-07T00:52:54+00:00"
-    },
-    {
-      "tag": "Labor",
-      "icon": "LAB",
-      "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
-      "body": "AI has not caused massive U.S. job losses, but data shows it is changing hiring, job hunting and how employees spend their time.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-      "published": "2026-12-06T15:06:45+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-      "body": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "published": "2026-12-04T15:52:20+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
-      "body": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "published": "2026-12-04T13:57:27+00:00"
     }
   ]
 }
