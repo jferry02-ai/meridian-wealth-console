@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T11:05:16+00:00",
+  "updated": "2026-12-12T11:24:53+00:00",
   "items": [
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
+      "body": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "published": "2026-12-11T20:37:45+00:00"
+    },
     {
       "tag": "Inflation",
       "icon": "INF",
@@ -63,15 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
       "published": "2026-12-09T19:17:00+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates\u2026again",
-      "body": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-      "published": "2026-12-09T17:41:15+00:00"
     }
   ]
 }
