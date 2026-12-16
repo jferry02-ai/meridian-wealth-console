@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T15:37:02+00:00",
+  "updated": "2026-12-16T09:35:30+00:00",
   "items": [
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "body": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "published": "2026-12-16T01:30:39+00:00"
+    },
     {
       "tag": "Markets",
       "icon": "MAR",
@@ -8,7 +17,7 @@
       "body": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-      "published": "2026-12-15T14:45:59+00:00"
+      "published": "2026-12-15T17:00:32+00:00"
     },
     {
       "tag": "Markets",
@@ -17,7 +26,7 @@
       "body": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "published": "2026-12-15T14:20:51+00:00"
+      "published": "2026-12-15T15:45:12+00:00"
     },
     {
       "tag": "Geopolitics",
@@ -63,15 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
       "published": "2026-12-11T20:37:45+00:00"
-    },
-    {
-      "tag": "Inflation",
-      "icon": "INF",
-      "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-      "body": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published": "2026-12-10T22:57:36+00:00"
     }
   ]
 }
