@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T09:35:30+00:00",
+  "updated": "2026-12-17T01:53:19+00:00",
   "items": [
+    {
+      "tag": "Rates",
+      "icon": "RAT",
+      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
+      "body": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "published": "2026-12-17T00:01:01+00:00"
+    },
     {
       "tag": "Markets",
       "icon": "MAR",
@@ -63,15 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
       "published": "2026-12-14T11:07:32+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
-      "body": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "published": "2026-12-11T20:37:45+00:00"
     }
   ]
 }
