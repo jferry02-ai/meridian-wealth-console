@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T02:49:55+00:00",
+  "updated": "2026-12-23T01:39:06+00:00",
   "items": [
+    {
+      "tag": "Geopolitics",
+      "icon": "GEO",
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "body": "With households saving rather than spending and businesses reluctant to borrow, investors are increasingly channeling excess liquidity into government bonds.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "published": "2026-12-22T02:48:32+00:00"
+    },
     {
       "tag": "Inflation",
       "icon": "INF",
@@ -63,15 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
       "published": "2026-12-15T17:00:32+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "body": "Wholesale inflation eased slightly in November, providing some potential relief for consumers, though underlying pressures remained.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "published": "2026-12-15T15:45:12+00:00"
     }
   ]
 }
