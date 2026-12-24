@@ -1,6 +1,24 @@
 {
-  "updated": "2026-12-23T01:39:06+00:00",
+  "updated": "2026-12-24T01:45:23+00:00",
   "items": [
+    {
+      "tag": "Inflation",
+      "icon": "INF",
+      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+      "body": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "published": "2026-12-23T15:16:06+00:00"
+    },
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+      "body": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "published": "2026-12-23T05:07:39+00:00"
+    },
     {
       "tag": "Geopolitics",
       "icon": "GEO",
@@ -54,24 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
       "published": "2026-12-17T00:01:01+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-      "body": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-      "published": "2026-12-16T01:30:39+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "The economy isn't doing Main Street many favors",
-      "body": "Corporate profits are booming and the economy is growing, but everyday workers and small businesses don't feel like they're reaping the benefits.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-      "published": "2026-12-15T17:00:32+00:00"
     }
   ]
 }
