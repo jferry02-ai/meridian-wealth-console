@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T01:45:23+00:00",
+  "updated": "2026-12-25T01:40:02+00:00",
   "items": [
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "body": "South Korea\u2019s AI boom reshaped chip workers\u2019 pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "published": "2026-12-24T06:41:17+00:00"
+    },
     {
       "tag": "Inflation",
       "icon": "INF",
@@ -63,15 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
       "published": "2026-12-17T03:52:12+00:00"
-    },
-    {
-      "tag": "Rates",
-      "icon": "RAT",
-      "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-      "body": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-      "published": "2026-12-17T00:01:01+00:00"
     }
   ]
 }
