@@ -1,14 +1,23 @@
 {
-  "updated": "2026-12-26T01:33:22+00:00",
+  "updated": "2026-12-29T03:56:30+00:00",
   "items": [
     {
       "tag": "Markets",
       "icon": "MAR",
-      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "body": "South Korea\u2019s AI boom reshaped chip workers\u2019 pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "published": "2026-12-24T06:41:17+00:00"
+      "published": "2026-12-28T03:51:54+00:00"
+    },
+    {
+      "tag": "Markets",
+      "icon": "MAR",
+      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
+      "body": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "published": "2026-12-28T02:01:54+00:00"
     },
     {
       "tag": "Inflation",
@@ -18,15 +27,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
       "published": "2026-12-23T15:16:06+00:00"
-    },
-    {
-      "tag": "Markets",
-      "icon": "MAR",
-      "title": "Japan\u2019s megabanks are betting billions on India\u2019s credit boom",
-      "body": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
-      "published": "2026-12-23T05:07:39+00:00"
     },
     {
       "tag": "Geopolitics",
