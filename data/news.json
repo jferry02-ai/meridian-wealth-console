@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T02:06:44+00:00",
+  "updated": "2026-12-31T01:52:28+00:00",
   "items": [
+    {
+      "tag": "Geopolitics",
+      "icon": "GEO",
+      "title": "China's factory activity contracts for a third straight month",
+      "body": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
+      "source": "CNBC Markets",
+      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "published": "2026-12-31T01:38:29+00:00"
+    },
     {
       "tag": "Markets",
       "icon": "MAR",
@@ -63,15 +72,6 @@
       "source": "CNBC Markets",
       "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
       "published": "2026-12-17T08:56:23+00:00"
-    },
-    {
-      "tag": "Energy",
-      "icon": "ENE",
-      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-      "body": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October.",
-      "source": "CNBC Markets",
-      "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-      "published": "2026-12-17T03:52:12+00:00"
     }
   ]
 }
